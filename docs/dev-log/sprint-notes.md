@@ -74,3 +74,7 @@
 ### Iteration 19 - 2026-12-17 10:36
 - **Change:** docs: update architecture decision record for state flow (#19)
 - **Status:** Verified locally and ready for review.
+
+### Iteration 20 - 2026-12-17 10:36
+- **Change:** chore: review dependency audit and lockfile notes (#20)
+- **Status:** Verified locally and ready for review.
