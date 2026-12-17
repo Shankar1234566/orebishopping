@@ -342,3 +342,7 @@
 ### Iteration 86 - 2026-12-17 10:54
 - **Change:** perf: note query optimization benchmarks for list endpoints (#86)
 - **Status:** Verified locally and ready for review.
+
+### Iteration 87 - 2026-12-17 10:54
+- **Change:** test: add regression test scenario notes for pagination (#87)
+- **Status:** Verified locally and ready for review.
