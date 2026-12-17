@@ -238,3 +238,7 @@
 ### Iteration 60 - 2026-12-17 10:47
 - **Change:** chore: review dependency audit and lockfile notes (#60)
 - **Status:** Verified locally and ready for review.
+
+### Iteration 61 - 2026-12-17 10:47
+- **Change:** refactor: tighten input validation edge cases in core handler (#61)
+- **Status:** Verified locally and ready for review.
