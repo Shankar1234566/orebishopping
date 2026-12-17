@@ -366,3 +366,7 @@
 ### Iteration 92 - 2026-12-17 10:55
 - **Change:** feat: document API response schema and error codes (#92)
 - **Status:** Verified locally and ready for review.
+
+### Iteration 93 - 2026-12-17 10:56
+- **Change:** chore: record integration test verification checklist (#93)
+- **Status:** Verified locally and ready for review.
