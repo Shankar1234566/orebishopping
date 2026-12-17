@@ -362,3 +362,7 @@
 ### Iteration 91 - 2026-12-17 10:55
 - **Change:** refactor: tighten input validation edge cases in core handler (#91)
 - **Status:** Verified locally and ready for review.
+
+### Iteration 92 - 2026-12-17 10:55
+- **Change:** feat: document API response schema and error codes (#92)
+- **Status:** Verified locally and ready for review.
